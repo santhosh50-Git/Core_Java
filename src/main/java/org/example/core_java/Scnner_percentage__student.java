@@ -1,7 +1,7 @@
 package org.example.core_java;
 import java.util.Scanner;
 
-public class percentage__student {
+public class Scnner_percentage__student {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         System.out.println("enter english marks :");
